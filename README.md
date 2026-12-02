@@ -4,9 +4,17 @@
 
 ---
 
-# Community-Aware Self-Supervised Graph Representation Learning for Community Detection in Attributed Networks
+## Research Paper
 
-Official implementation of the **RAGE-CD** (Residual Attention Graph Embedding for Community Detection) method, introduced in the research paper **“Community-Aware Self-Supervised Graph Representation Learning for Community Detection in Attributed Networks.”**
+**Paper:** [Community-aware self-supervised graph representation learning for community detection in attributed networks](https://doi.org/10.1007/s13278-026-01665-6)
+
+**Journal:** Social Network Analysis and Mining (Springer Nature), 2026
+
+**Authors:** Parmida Ghamari, Masoud Asadpour, and Alireza Rezvanian
+
+**DOI:** [10.1007/s13278-026-01665-6](https://doi.org/10.1007/s13278-026-01665-6)
+
+**Implementation:** This repository provides the official implementation of the proposed RAGE-CD framework.
 
 This repository implements a two-stage self-supervised framework for community detection in attributed networks, combining a **Residual Graph Attention Network (Residual GAT)** encoder with **Deep Graph Infomax (DGI)** pretraining and community-aware fine-tuning through modularity optimization, KL-based cluster refinement, entropy regularization, and the DGI objective.
 
@@ -349,11 +357,13 @@ notebooks/demo.ipynb
 If you use this implementation in academic work, please cite the corresponding paper:
 
 ```bibtex
-@article{ghamari_self_supervised_graph_representation,
-  title   = {Self-Supervised Graph Representation Learning with Community-Aware Optimization for Attributed Networks Community Detection},
+@article{ghamari2026community,
+  title   = {Community-aware self-supervised graph representation learning for community detection in attributed networks},
   author  = {Ghamari, Parmida and Asadpour, Masoud and Rezvanian, Alireza},
+  journal = {Social Network Analysis and Mining},
   year    = {2026},
-  note    = {Research implementation}
+  doi     = {10.1007/s13278-026-01665-6},
+  url     = {https://doi.org/10.1007/s13278-026-01665-6}
 }
 ```
 
