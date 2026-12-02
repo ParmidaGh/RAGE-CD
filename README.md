@@ -312,9 +312,9 @@ Self-Supervised-Community-Aware-Graph-Representation-Learning-for-Attributed-Net
 ## Clone Repository
 
 ```bash
-git clone https://github.com/ParmidaGh/Self-Supervised-Community-Aware-Graph-Representation-Learning-for-Attributed-Networks.git
+git clone https://github.com/ParmidaGh/RAGE-CD.git
 
-cd Self-Supervised-Community-Aware-Graph-Representation-Learning-for-Attributed-Networks
+cd RAGE-CD
 ```
 
 ## Install Dependencies
